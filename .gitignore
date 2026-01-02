@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Django
+*.log
+*.sqlite3
+/media/
+staticfiles/
+
+# ENV
+.env
+*.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# Docker
+*.pid
+*.sock
+
+# pytest
+htmlcov/
+.coverage
+.pytest_cache/
+
+# My stuff
+/tmp/
+.DS_Store
